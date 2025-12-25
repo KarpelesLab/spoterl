@@ -1,0 +1,21 @@
+{application, spoterl,
+ [{description, "Erlang client library for the Spot secure messaging protocol"},
+  {vsn, "0.1.0"},
+  {registered, []},
+  {applications,
+   [kernel,
+    stdlib,
+    crypto,
+    public_key,
+    ssl,
+    inets,
+    bottlerl,
+    gun,
+    uuid,
+    jiffy
+   ]},
+  {env, []},
+  {modules, []},
+  {licenses, ["MIT"]},
+  {links, [{"GitHub", "https://github.com/KarpelesLab/spoterl"}]}
+ ]}.
